@@ -1,0 +1,24 @@
+  const screens = document.querySelectorAll('.screen');
+
+function showScreen(id) {
+  screens.forEach(screen => screen.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+
+document.getElementById('btn-yes').addEventListener('click', () => {
+  showScreen('intro');
+});
+
+document.getElementById('btn-no').addEventListener('click', () => {
+  window.location.href = 'about:blank';
+});
+
+document.getElementById('btn-continue').addEventListener('click', () => {
+  showScreen('plans');
+});
+
+document.querySelectorAll('[data-link]').forEach(button => {
+  button.addEventListener('click', () => {
+    window.location.href = button.getAttribute('data-link');
+  });
+});

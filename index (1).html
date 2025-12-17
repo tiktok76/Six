@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Resgatar Recompensas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top-timer">
+    SEU SALDO EXPIRA EM <span id="timer">00:16:20</span>
+  </div>
+
+  <main class="container">
+
+    <h1 class="title">Resgatar recompensas</h1>
+
+    <section class="saldo-card">
+      <div>
+        <p class="label">Seu saldo</p>
+        <h2>R$ 1.787,29</h2>
+        <small>= 17.872.900 pontos</small>
+      </div>
+      <div class="coin">P</div>
+    </section>
+
+    <p class="ultima">Última recompensa: R$ 646,43</p>
+
+    <section class="saque">
+      <h3>Sacar dinheiro</h3>
+      <p class="pix">Transferência via Pix</p>
+
+      <div class="valores">
+        <button onclick="abrirPagamento(399.99)">R$ 399,99</button>
+        <button onclick="abrirPagamento(999.99)">R$ 999,99</button>
+        <button onclick="abrirPagamento(1300.50)">R$ 1.300,50</button>
+      </div>
+
+      <div class="valor-total">
+        R$ 1.787,29
+      </div>
+
+      <button class="btn-sacar" onclick="abrirPagamento(23.99)">
+        Sacar dinheiro
+      </button>
+
+      <p class="info">
+        Para sacar dinheiro, você precisa de um saldo mínimo.
+      </p>
+    </section>
+
+    <section class="tarefas">
+      <h3>Parabéns!</h3>
+      <p>Você concluiu todas as tarefas</p>
+      <strong class="destaque">R$ 1.787,29</strong>
+    </section>
+
+  </main>
+
+  <!-- MODAL DE PREMIAÇÃO -->
+  <div id="modalPremio" class="modal hidden">
+    <div class="modal-box">
+      <h2>Gol de Prêmios</h2>
+      <p>Parabéns! Como parte de uma campanha exclusiva.</p>
+      <h1>R$ 1.787,29</h1>
+      <p class="expira">Expira em <span id="modalTimer">00:16:32</span></p>
+      <button onclick="fecharModal()">Obrigado</button>
+    </div>
+  </div>
+
+  <!-- MODAL DE PAGAMENTO -->
+  <div id="modalPagamento" class="modal hidden">
+    <div class="modal-box">
+      <h2>Finalizar saque</h2>
+      <p>Taxa para liberação:</p>
+      <h1 id="valorPagamento">R$ 23,99</h1>
+
+      <a id="pixLink" class="btn-sacar" href="#">
+        Pagar com Pix
+      </a>
+
+      <button onclick="fecharPagamento()" class="btn-voltar">
+        Voltar
+      </button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
